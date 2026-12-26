@@ -15,7 +15,7 @@ export VENV_MET="$OFFICIEL/model_equality/.venv"
 export VENV_WATERMARK="$OFFICIEL/Hackathon_Watermark_Localisation_Task/.venv"
 # Caches : ceux de teammate.sh / hackathon_setup.sh s'ils existent, sinon les nôtres
 export HF_HOME="${HF_HOME:-$DIR/hf_cache}"
-export HF_HUB_OFFLINE=1                           # pas d'internet sur les nœuds de calcul (API MET : voir met/)
+export HF_HUB_OFFLINE=1                           # pas d'internet sur les nœuds de calcul (API MET : voir tache2_model_equality/)
 export SCORES_CSV="$DIR/scores.csv"               # journal des scores commun à toute l'équipe
 umask 002                                         # fichiers lisibles et modifiables par l'équipe
 export PYTHONUNBUFFERED=1

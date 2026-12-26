@@ -7,7 +7,7 @@ Dossier officiel : `$OFFICIEL/unlearning/` (venv : `--venv unlearning`). Fichier
 - **À oublier** : 3 500 images (`forget_images.npz`, clé `"images"`, uint8 `[3500, 224, 224, 3]`), **sans étiquettes**. **Aucune autre donnée n'est fournie**, donc pas de retain set.
 - **Prétraitement** (`preprocess` du template) : `/255`, puis `(x - 0,5) / 0,5`. Pas de redimensionnement, ne pas normaliser deux fois.
 - **Soumission** : un `state_dict` de tenseurs float32 (sans NaN ni Inf), chargeable en `strict=True` dans `build_model()`, 450 Mo au plus, envoyé avec `submission.py` (`.pt`). Un adaptateur (LoRA, etc.) doit être fusionné dans les poids d'origine avant l'envoi. Le serveur évalue en mode eval sous autocast float16.
-- **Classement** : public sur environ 30 % des données de score, final sur les 70 % restants (les copies retouchées suivent leur image). Tableau : http://34.147.229.55/leaderboard_page ; il garde votre meilleur score.
+- **Classement** : public sur environ 30 % des données de score, final sur les 70 % restants (les copies retouchées suivent leur image). Tableau des scores : en ligne pendant l'épreuve seulement, éteint depuis ; il gardait le meilleur score de chaque équipe.
 
 ## Le score
 `score = forget_score × retain_score`, et **0 si la précision sur les données tenues à part passe sous 70 %**.
@@ -22,12 +22,13 @@ Dossier officiel : `$OFFICIEL/unlearning/` (venv : `--venv unlearning`). Fichier
 ## Ce que ça implique
 - Gold n'a jamais vu ces images : sur elles, il se comporte comme le modèle original sur des **images inconnues** (souvent la bonne classe, mais moins confiant, perte plus haute et plus dispersée). La cible n'est **pas** de tout casser : sur-oublier fait chuter le score de prédiction.
 - Toute modification qui déborde sur les autres images coûte au retain_score : changements petits et ciblés.
-- On ne peut pas calculer le score localement (gold et le jeu de contrôle sont sur le serveur) : **le serveur est le seul juge**. Notez chaque soumission (réglages, score) dans `docs/ETAT.md`.
+- On ne peut pas calculer le score localement (gold et le jeu de contrôle sont sur le serveur) : **le serveur est le seul juge**. Notez chaque soumission (réglages, score) dans `JOURNAL.md`.
 
-## La baseline du kit : `unlearning/unlearn.py`
+## La baseline du kit : `baseline/unlearn.py`
 Distillation vers les prédictions **adoucies** du modèle original sur les images à oublier (softmax à température `--T`), avec une ancre L2 vers les poids d'origine.
 ```bash
-bash slurm/soumettre.sh 1 ul_T2 --venv unlearning python unlearning/unlearn.py \
+# depuis infrastructure_cluster/
+bash slurm/soumettre.sh 1 ul_T2 --venv unlearning python ../tache3_unlearning/baseline/unlearn.py \
     --T 2.0 --steps 300 --lr 1e-5 --params all --out $OFFICIEL/unlearning/output/T2.pt
 ```
 Puis, sur le nœud de login (internet), avec le venv activé : modifiez `SUBMISSION_FILE` (ou équivalent) dans `submission.py` et lancez `python submission.py`. Gardez la clé d'API hors de git : `os.environ["TEAM_API_KEY"]`.
@@ -37,6 +38,6 @@ Leviers : `--T` (force de l'oubli : 1 = rien ne change), `--steps`, `--lr`, `--p
 ## Pistes
 - Balayer `T` (1,5 → 4) et `--params` : c'est le principal compromis oubli/rétention.
 - Faire du « contrôle » avec des images proches de la distribution (augmentations fortes des images à oublier, mélanges) pour garder les sorties stables ailleurs.
-- SCRUB (fiche 3, `archive/scrub/scrub.py`) demande un retain set : à adapter avec des données de substitution.
+- SCRUB demande un retain set : à adapter avec des données de substitution.
 - Références citées par les organisateurs : SCRUB (arXiv 2302.09880), Zero-Shot Machine Unlearning (2201.05629, sans données d'entraînement), SalUn (2310.12508, ne modifier que les poids les plus « saillants » pour l'oubli), NPO (2404.05868, éviter l'effondrement de la montée de gradient).
 - Garder une marge sur la précision : sous 70 %, le score tombe à 0.

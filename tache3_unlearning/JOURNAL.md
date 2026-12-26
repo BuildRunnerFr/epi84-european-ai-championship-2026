@@ -1,7 +1,7 @@
 # Journal de l'épreuve 3 (unlearning) — démarche et évolution
 
 Document de synthèse pour la présentation. Le détail de chaque version est dans `versions/vN/NOTES.md`,
-les scores bruts dans `lb_journal.txt`. Mis à jour le 22/11 à 5h30 (voir la section « Nuit du 21 au 22 » en bas :
+les scores bruts dans un journal non publié. Mis à jour le 22/11 à 5h30 (voir la section « Nuit du 21 au 22 » en bas :
 elle CORRIGE plusieurs conclusions du tableau ci-dessous, notamment sur les « 9 classes retirées »).
 
 ## Le problème en une phrase

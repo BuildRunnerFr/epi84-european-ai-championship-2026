@@ -4,6 +4,8 @@ Les GPU sont au centre de calcul de Jülich (JSC). On y accède par JuDoor. Les 
 
 Dans les scripts, `PROJET`, `TITULAIRE`, `RESERVATION` et `LOGIN` tiennent la place des vraies valeurs : il faut les rétablir avant de lancer une commande.
 
+Les commandes `bash slurm/…`, `sbatch slurm/…` et `bash setup/…` se lancent depuis ce dossier, `infrastructure_cluster/` : c'est lui que les scripts appellent « la racine du clone ».
+
 ## Les trois machines
 
 | Machine | Internet | GPU | Rôle |
@@ -39,7 +41,7 @@ $DIR/scores.csv  journal des scores de toute l'équipe
 ## L'installation (faite le 21/11)
 
 - Setup officiel : `source ~/hackathon_setup.sh` (titulaire), `source teammate.sh` (chaque membre), avec `TEAM_LEAD="TITULAIRE"`, `TEAM_FOLDER="Epi84"`. Données et venvs dans `$OFFICIEL`.
-- Tâche 1 : starter kit et venv construits à la main (voir `docs/TACHE_1_watermark.md`).
+- Tâche 1 : starter kit et venv construits à la main (voir `../tache1_watermark/ENONCE.md`).
 - Dossier d'équipe `$DIR` et files : `setup/partage.sh`, puis `sbatch slurm/noeud.sh` et `bash slurm/relancer.sh` (titulaire).
 
 ## Lancer sur les GPU : les files d'attente
@@ -60,7 +62,7 @@ ordinateur --ssh jsc--> nœud de login --dépose--> $DIR/queue/gpuN/attente/ --e
 **À chaque run**, depuis la racine de ton clone, sur le nœud de login :
 
 ```bash
-bash slurm/soumettre.sh <gpu> <nom_court> <commande...>   # ex. : 1 ul_T2 --venv unlearning python unlearning/unlearn.py
+bash slurm/soumettre.sh <gpu> <nom_court> <commande...>   # ex. : 1 ul_T2 --venv unlearning python ../tache3_unlearning/baseline/unlearn.py
 bash slurm/file.sh                                        # état des 4 files
 tail -f $DIR/queue/logs/<nom affiché>.log                  # suivre le run (chemin affiché par soumettre.sh)
 bash slurm/annuler.sh <gpu>                               # arrêter la commande en cours
@@ -80,7 +82,7 @@ Les files ont été testées sans GPU : dépôt, ordre, annulation, arrêt, repr
 
 - `slurm/shell.sh`, pour le titulaire seulement, ouvre un terminal dans son propre job.
 
-La machine est JURECA-DC : compte `PROJET`, partition `dc-gpu`, réservation `RESERVATION` (jusqu'au 22/11 14h). Ces valeurs sont déjà dans les lignes `#SBATCH`.
+La machine est JURECA-DC : compte `PROJET`, partition `dc-gpu`, réservation `RESERVATION` (jusqu'au 22/11 14h). Les lignes `#SBATCH` portent ces mêmes mots repères.
 
 ## Les règles du GPU partagé
 

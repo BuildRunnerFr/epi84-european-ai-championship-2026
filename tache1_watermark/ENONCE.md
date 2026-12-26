@@ -19,7 +19,7 @@ Dossier officiel : `$OFFICIEL/Hackathon_Watermark_Localisation_Task/` (venv : `-
 ## La soumission
 - Un fichier `.pt` : `{"image_names": [noms sans .png], "masks": tenseur bool [1020, 128, 128]}`, chaque image de test une seule fois, **20 Mo au plus** (un tenseur bool fait environ 17 Mo).
 - Envoi : `submit(chemin)` de `submission_template.py`, avec `BASE_URL = "http://34.147.229.55"` (le serveur du tableau des scores) et la clé d'équipe. **Sur le nœud de login** (internet). Clé : `os.environ["TEAM_API_KEY"]`, jamais dans git.
-- Tableau des scores : http://34.147.229.55/leaderboard_page
+- Tableau des scores : en ligne pendant l'épreuve seulement, éteint depuis.
 
 ## Le kit officiel (`starter_kit.zip`)
 - `wmloc/data.py` : `LocalisationDataset(root, split)`, éléments `image` (uint8 512×512×3), `image_name`, `method`, `message` (bits), et pour le train `mask`, `mask128`, `full_watermark`.
@@ -36,15 +36,16 @@ python -c "from wmloc.data import unzip; unzip('train.zip', 'release'); unzip('t
 ```
 `requirements.txt` fixe torch 2.5.1 (CUDA 12.4) : compatible avec le pilote des GPU de JURECA.
 
-## La baseline du kit : `watermark/baseline.py`
+## La baseline du kit : `recherche/baseline.py`
 - **`--mode window`** (sans entraînement) : on connaît la méthode et le message de chaque image, donc on décode des **fenêtres glissantes** (128 et 256 px, pas de 64) avec le décodeur de la méthode, on note le taux de bits justes de chaque fenêtre, on moyenne sur les pixels, puis on seuille. Seuil réglé par méthode sur le train. Écrit `output/window.pt` et `output/window_maps.npz`.
 - **`--mode unet`** : petit réseau de segmentation (image + passe-haut + méthode, et la carte du mode window si `--maps`) vers la grille 128×128, entraîné sur 80 % du train, mIoU sur les 20 % restants (par méthode). `--toutes` pour la version finale sur tout le train.
 ```bash
-bash slurm/soumettre.sh 2 wm_window --venv watermark python watermark/baseline.py --mode window
-bash slurm/soumettre.sh 2 wm_unet --venv watermark python watermark/baseline.py --mode unet \
+# depuis infrastructure_cluster/
+bash slurm/soumettre.sh 2 wm_window --venv watermark python ../tache1_watermark/recherche/baseline.py --mode window
+bash slurm/soumettre.sh 2 wm_unet --venv watermark python ../tache1_watermark/recherche/baseline.py --mode unet \
     --maps $OFFICIEL/Hackathon_Watermark_Localisation_Task/output/window_maps.npz
 ```
-Le score local (mIoU de validation) va dans le journal des scores. Test sans GPU : `python watermark/baseline.py --fake --mode unet --epochs 1`.
+Le score local (mIoU de validation) va dans le journal des scores. Test sans GPU : `python recherche/baseline.py --fake --mode unet --epochs 1`.
 
 ## Pistes
 - **Données synthétiques illimitées** : les embedders sont fournis. Tatouer des images propres (régions propres du train, autres images) avec des messages aléatoires, puis recoller des morceaux de formes variées : autant de paires (image, masque) que voulu pour entraîner le réseau.
