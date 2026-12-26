@@ -1,8 +1,8 @@
 """Tâche 1 : protocole d'évaluation commun (plis gelés, références triviales, critère de gain).
 
-  python watermark/protocole.py --creer      # une seule fois : écrit watermark/splits.json (refuse s'il existe)
-  python watermark/protocole.py              # références triviales, sur les plis gelés
-  python watermark/protocole.py --fake       # test sans données
+  python recherche/protocole.py --creer      # une seule fois : écrit recherche/splits.json (refuse s'il existe)
+  python recherche/protocole.py              # références triviales, sur les plis gelés
+  python recherche/protocole.py --fake       # test sans données
 
 Les plis : 5, stratifiés par méthode x full_watermark (seule information de type de retouche disponible),
 graine 0. Ne plus jamais les modifier : toutes les expériences les utilisent (charger_plis()).
@@ -20,7 +20,7 @@ import numpy as np
 
 RACINE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RACINE))
-CHEMIN_PLIS = RACINE / "watermark" / "splits.json"
+CHEMIN_PLIS = Path(__file__).resolve().parent / "splits.json"
 METHODES = ["pixelseal", "trustmark", "stegastamp"]
 K = 5
 
