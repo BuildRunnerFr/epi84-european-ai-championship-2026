@@ -12,7 +12,7 @@ Paris, 21–22 novembre 2026.
 | 3 | [Faire oublier des images à un modèle](tache3_unlearning/) | Rendre un modèle indiscernable d'un modèle réentraîné sans 3 500 images | **0,324** |
 
 > Ces scores viennent du classement public, calculé sur une partie des tests.
-> Le classement final utilise une partie cachée.
+> Le classement final utilise une partie cachée : l'équipe a terminé 9e sur plus de 50.
 
 ---
 
@@ -134,17 +134,21 @@ trop coller à ce classement est réel.
 - Quand les modèles sont ouverts, on peut tester exactement, et connaître la limite du test.
 - Avant d'optimiser, comprendre ce que la métrique récompense.
 
+## Équipe
+
+Projet d'équipe, classé 9e sur plus de 50 équipes.
+
 ## Organisation du dépôt
 
 ```
 tache1_watermark/         énoncé, journal de recherche, scripts de recherche, solution finale (v60 à v63)
 tache2_model_equality/    énoncé, scripts d'analyse, solution finale (v80)
-tache3_unlearning/        énoncé, journal, baseline, une version par idée (versions/v1 à v70)
+tache3_unlearning/        énoncé, journal, baseline, une version par idée (versions/v1 à v57, puis v70)
 infrastructure_cluster/   files d'attente des GPU, scripts de soumission, journal des scores
 ```
 
-Chaque dossier de version contient son code, ses scripts de lancement et un `NOTES.md` : l'idée, les
-paramètres, les mesures locales et le score obtenu.
+La plupart des dossiers de version contiennent leur code, leurs scripts de lancement et un `NOTES.md` :
+l'idée, les paramètres, les mesures locales et le score obtenu.
 
 ## Ce qui n'est pas ici
 
