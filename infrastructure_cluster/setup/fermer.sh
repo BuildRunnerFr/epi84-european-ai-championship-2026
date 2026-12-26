@@ -1,7 +1,7 @@
 #!/bin/bash
 # Ferme un dossier aux autres équipes et l'ouvre aux seuls membres listés (ACL).
 # Pour le dossier OFFICIEL créé par hackathon_setup.sh, s'il est lisible par tout le
-# groupe training2666 (commun à toutes les équipes). Par le chef d'équipe :
+# groupe PROJET (commun à toutes les équipes). Par le chef d'équipe :
 #   bash setup/fermer.sh <dossier> <identifiant1> <identifiant2> ...
 # Ne touche qu'aux fichiers qui vous appartiennent : chaque membre qui y a créé des
 # fichiers relance la commande pour les siens.

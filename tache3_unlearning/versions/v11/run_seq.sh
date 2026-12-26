@@ -2,7 +2,7 @@
 # v11 : recette du record (v5/f20_p8, sans professeur v9) + cible moyennee sur 8 vues modifiees, 2 forces d'oubli.
 # Puis extinction beta=7 (comme le record f20_p8_b7). ~3 min par run. N'ecrit que dans v11/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v11 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

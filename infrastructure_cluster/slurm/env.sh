@@ -1,7 +1,7 @@
 #!/bin/bash
 # Variables communes aux jobs (test.sh, noeud.sh) et à chaque commande des files.
 # À remplir une fois, puis depuis la racine du dépôt :  source slurm/env.sh
-export DIR="/p/project1/training2666/team_Epi84"
+export DIR="/p/project1/PROJET/team_Epi84"
 case "$DIR" in "<"*) echo "Remplacez <dossier_projet> dans slurm/env.sh"
                      return 1 2>/dev/null || exit 1;; esac
 # Modules JSC : le même Python sur le login et sur les nœuds GPU (vérifier : module spider Python)
@@ -9,7 +9,7 @@ export MODULES="Stages/2025 GCC Python"
 module load $MODULES 2>/dev/null || echo "Attention : module load $MODULES a échoué (voir module spider Python)"
 [ -f "$DIR/env/bin/activate" ] && source "$DIR/env/bin/activate"
 # Dossier officiel des organisateurs (hackathon_setup.sh) : données + un .venv par tâche
-export OFFICIEL="/p/scratch/training2666/huang25/Epi84"   # TEAM_FOLDER de hackathon_setup.sh
+export OFFICIEL="/p/scratch/PROJET/TITULAIRE/Epi84"   # TEAM_FOLDER de hackathon_setup.sh
 export VENV_UNLEARNING="$OFFICIEL/unlearning/.venv"
 export VENV_MET="$OFFICIEL/model_equality/.venv"
 export VENV_WATERMARK="$OFFICIEL/Hackathon_Watermark_Localisation_Task/.venv"

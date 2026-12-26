@@ -11,7 +11,7 @@ Pour chaque type : distance = moyenne des rangs sur ses prompts ; AUC (différen
 (prompts 1-3 contre 4-5) pour vérifier qu'un bon type le reste sur des prompts qu'on n'a pas regardés.
 Enfin : MCC « même modèle » d'un regroupement à seuil (moyenne sur les types retenus), comme score_practice.py.
 
-  python met/eval_sonde.py --reponses $OFFICIEL/model_equality/output/huang25/sonde_ref.jsonl
+  python met/eval_sonde.py --reponses $OFFICIEL/model_equality/output/TITULAIRE/sonde_ref.jsonl
   python met/eval_sonde.py --fake
 """
 import argparse

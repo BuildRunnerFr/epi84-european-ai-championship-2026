@@ -21,8 +21,8 @@ la plus probable.
 
   source slurm/env.sh && python met/score_local.py --telecharger
   bash slurm/soumettre.sh 0 met_local python met/score_local.py \\
-      --answers /p/scratch/training2666/huang25/Epi84/model_equality/reference_answers_equipe.jsonl \\
-      --key /p/scratch/training2666/huang25/Epi84/model_equality/practice_answers.csv
+      --answers /p/scratch/PROJET/TITULAIRE/Epi84/model_equality/reference_answers_equipe.jsonl \\
+      --key /p/scratch/PROJET/TITULAIRE/Epi84/model_equality/practice_answers.csv
 Sortie : un tableau par endpoint, et results/score_local.csv (une ligne par réponse et par modèle).
 """
 import argparse

@@ -15,7 +15,7 @@
   calée sur les statistiques du train (surfaces, rapports, types), pas sur le score ; validation sur les vraies images.
 - **Test** : prédiction finale seulement. **Score public** : un seul regard, à la fin, comme contrôle indépendant.
 - Pas d'augmentation miroir / rotation tant qu'elle n'est pas validée (H4).
-- **Ressources** : GPU 2 (watermark) et GPU 3, attribué à la tâche 1 par huang25 à 18h15. Supports du synthétique : train seulement (pas de téléchargement).
+- **Ressources** : GPU 2 (watermark) et GPU 3, attribué à la tâche 1 par le titulaire à 18h15. Supports du synthétique : train seulement (pas de téléchargement).
 
 ## Références (protocole)
 

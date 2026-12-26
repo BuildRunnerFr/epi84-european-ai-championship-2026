@@ -1,5 +1,5 @@
 # v31 : meme recette que v30 (record), avec d'autres choix de classes "entieres". Appele par run_a.sh / run_b.sh.
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v31 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

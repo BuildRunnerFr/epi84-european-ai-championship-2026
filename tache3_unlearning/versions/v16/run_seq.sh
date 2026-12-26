@@ -3,7 +3,7 @@
 # a la fois (ancrage, vitesse/duree, temperature, poids des copies, couches libres...). Puis extinction beta=7.
 # ~20-25 min au total. N'ecrit que dans v16/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v16 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

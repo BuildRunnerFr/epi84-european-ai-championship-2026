@@ -2,7 +2,7 @@
 # v8 : enregistre les reponses de tous nos modeles (aucun entrainement), ~4-5 min sur 1 GPU.
 # A deposer dans la file d'un GPU de l'equipe. N'ecrit que dans v8/cache et v8/logs.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v8 || exit 1
 mkdir -p cache logs
 $B/.venv/bin/python cache.py \

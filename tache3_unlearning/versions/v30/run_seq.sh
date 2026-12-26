@@ -3,7 +3,7 @@
 # d'extinction). Classes entieres = {0,29,30,31,33,38}. Puis extinction beta=7 sur ces 6 classes seulement.
 # 2 entrainements (~4 min chacun). N'ecrit que dans v30/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v30 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

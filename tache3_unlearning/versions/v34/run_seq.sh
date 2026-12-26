@@ -2,7 +2,7 @@
 # v34 : preparation des images exterieures (COCO val, lues dans le zip, 1 seul fichier en sortie), puis re-distillation
 # du vrai modele : 2 puis 4 derniers blocs remis a zero, 2000 pas (~12 min chacun). N'ecrit que dans v34/ et ext/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v34 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

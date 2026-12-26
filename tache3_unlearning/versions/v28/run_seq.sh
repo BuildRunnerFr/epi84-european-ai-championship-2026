@@ -3,7 +3,7 @@
 # poids des 4 graines, puis extinction beta=7. Sert aussi a mesurer le hasard d'un entrainement a l'autre.
 # ~4 min par run. N'ecrit que dans v28/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v28 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

@@ -1,7 +1,7 @@
 {
  "args": {
   "diag": false,
-  "init": "/p/scratch/training2666/huang25/Epi84/unlearning/v6/subs/f20_p8_b12.pt",
+  "init": "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v6/subs/f20_p8_b12.pt",
   "mos_exclude_full": true,
   "target": "init",
   "delta": 8.0,

@@ -6,7 +6,7 @@
   "target": "delta",
   "delta": 8.0,
   "full_classes": "",
-  "ext_anchor": "/p/scratch/training2666/huang25/Epi84/unlearning/ext/coco_val_224.npy",
+  "ext_anchor": "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/ext/coco_val_224.npy",
   "ext_frac": 1.0,
   "tilt": 0.0,
   "teacher_beta": 0.0,
@@ -48,7 +48,7 @@
   "bs": 48,
   "lr": 5e-05,
   "seed": 0,
-  "out": "/p/scratch/training2666/huang25/Epi84/unlearning/v70/subs/s1_ep_7_7.pt"
+  "out": "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v70/subs/s1_ep_7_7.pt"
  },
  "history": [
   {

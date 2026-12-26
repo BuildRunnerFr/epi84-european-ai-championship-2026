@@ -7,8 +7,8 @@ import argparse, json, sys
 from pathlib import Path
 import numpy as np
 
-T = Path("/p/scratch/training2666/huang25/Epi84/Hackathon_Watermark_Localisation_Task")
-W = Path("/p/scratch/training2666/huang25/Epi84/depot-coequipier")
+T = Path("/p/scratch/PROJET/TITULAIRE/Epi84/Hackathon_Watermark_Localisation_Task")
+W = Path("/p/scratch/PROJET/TITULAIRE/Epi84/depot-coequipier")
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(W))
 from watermark.protocole import K, METHODES, charger_plis, gain_robuste, miou_lot, resume, texte  # noqa

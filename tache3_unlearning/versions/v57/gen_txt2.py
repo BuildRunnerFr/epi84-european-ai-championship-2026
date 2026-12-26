@@ -8,7 +8,7 @@ Usage : python gen_txt2.py <classe debut> <classe fin> <n par classe> <graine> <
 import sys, os, time
 os.environ["HF_HUB_OFFLINE"] = "1"; os.environ["TRANSFORMERS_OFFLINE"] = "1"
 from pathlib import Path
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); sys.path.insert(0, str(B / "v30")); sys.path.insert(0, str(B)); sys.path.append(str(B / "pylib_gen"))
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); sys.path.insert(0, str(B / "v30")); sys.path.insert(0, str(B)); sys.path.append(str(B / "pylib_gen"))
 import numpy as np, torch, torch.nn.functional as F
 c0, c1, n, seed, pref = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]), sys.argv[5]; thr = float(sys.argv[6]) if len(sys.argv) > 6 else 0.6
 Z, OBJ = [], []

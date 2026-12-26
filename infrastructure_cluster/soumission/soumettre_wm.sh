@@ -6,7 +6,7 @@
 # jamais deux fois le meme fichier. Journal : wm_journal.txt.
 # Usage : bash soumettre_wm.sh v60/subs/xxx.pt
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning; W=/p/scratch/training2666/huang25/Epi84/Hackathon_Watermark_Localisation_Task
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning; W=/p/scratch/PROJET/TITULAIRE/Epi84/Hackathon_Watermark_Localisation_Task
 cd $B || exit 1
 [ -f $B/wm_STOP ] && { echo "arrete : wm_STOP present, aucun envoi"; exit 2; }
 F="${1:?usage : bash soumettre_wm.sh v6N/subs/fichier.pt}"

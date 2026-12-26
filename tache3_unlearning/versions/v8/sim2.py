@@ -1,7 +1,7 @@
 import torch, json, math, itertools, torch.nn.functional as F
 from pathlib import Path
 torch.set_num_threads(4); torch.manual_seed(0)
-C = Path('/p/scratch/training2666/huang25/Epi84/unlearning/v8/cache')
+C = Path('/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v8/cache')
 meta = torch.load(C/'_meta.pt'); y, full, FULL = meta['y'], meta['full'], meta['full_cls']; N = len(y)
 names = sorted(p.stem for p in C.glob('*.pt') if p.stem != '_meta')
 cache = {n: torch.load(C/f'{n}.pt') for n in names}

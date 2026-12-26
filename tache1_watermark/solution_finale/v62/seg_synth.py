@@ -25,8 +25,8 @@ import torch.nn as nn
 import torch.nn.functional as F
 from PIL import Image
 
-TASK = Path("/p/scratch/training2666/huang25/Epi84/Hackathon_Watermark_Localisation_Task")
-OUT = Path("/p/scratch/training2666/huang25/Epi84/unlearning/v62")
+TASK = Path("/p/scratch/PROJET/TITULAIRE/Epi84/Hackathon_Watermark_Localisation_Task")
+OUT = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v62")
 sys.path.insert(0, str(TASK))
 from wmloc.utils import miou_image            # metrique officielle  # noqa: E402
 from wmloc.watermarks import load_watermark   # embedders officiels  # noqa: E402

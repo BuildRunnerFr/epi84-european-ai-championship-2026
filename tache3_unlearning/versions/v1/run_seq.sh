@@ -1,9 +1,9 @@
 #!/bin/bash
 # Sweep v1 SEQUENTIEL sur UN seul GPU (celui de la file qui execute la commande).
 # Pas de sbatch, pas de CUDA_VISIBLE_DEVICES : a deposer dans la file du GPU 1.
-# Usage : bash /p/scratch/training2666/huang25/Epi84/unlearning/v1/run_seq.sh
+# Usage : bash /p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v1/run_seq.sh
 set -u
-cd /p/scratch/training2666/huang25/Epi84/unlearning/v1 || exit 1
+cd /p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v1 || exit 1
 mkdir -p subs logs
 PY=../.venv/bin/python
 

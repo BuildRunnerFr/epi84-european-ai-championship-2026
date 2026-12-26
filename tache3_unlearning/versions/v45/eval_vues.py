@@ -6,7 +6,7 @@ Usage : python eval_vues.py tag1=chemin1.pt ...   -> v45/cache_v_<tag>.pt"""
 import sys
 from pathlib import Path
 import torch
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); V = B / "v45"; sys.path.insert(0, str(B / "v30"))
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); V = B / "v45"; sys.path.insert(0, str(B / "v30"))
 import unlearn as U
 from task_template import load_model, load_forget_images
 forget = load_forget_images()

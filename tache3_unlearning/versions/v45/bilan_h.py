@@ -3,7 +3,7 @@
 forme des reponses sur les AUTRES images, loss des sacrifiees. Usage : python bilan_h.py tag:fichier_sac[:part][@tau] ..."""
 import sys, json, numpy as np, torch, torch.nn.functional as F
 torch.set_num_threads(4)
-B = "/p/scratch/training2666/huang25/Epi84/unlearning/"; V = B + "v45/"
+B = "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/"; V = B + "v45/"
 y = torch.load(V + "cache.pt")["y"]; n = len(y); FITS = np.array(json.load(open(V + "fits2.json"))["fits"])[:14]
 def ms_fit(st):
     mu, sg, dm, ds = FITS[:, 0], FITS[:, 1], FITS[:, 2], FITS[:, 3]

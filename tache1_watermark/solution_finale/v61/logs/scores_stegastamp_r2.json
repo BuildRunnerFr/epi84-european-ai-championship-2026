@@ -27,7 +27,7 @@
   "bs": 12,
   "eval_every": 60,
   "seed": 0,
-  "init": "/p/scratch/training2666/huang25/Epi84/unlearning/v61/poids_stegastamp_r1.pt",
+  "init": "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v61/poids_stegastamp_r1.pt",
   "no_dry": false
  }
 }

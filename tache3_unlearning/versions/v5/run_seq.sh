@@ -4,7 +4,7 @@
 # Grille ajustee apres v4 : l'eleve n'atteint pas les cibles fortes (ancrage mosaiques) -> on teste
 # l'option mosaiques (mos_full_delta) et un ancrage plus faible (w_ret 1).
 set -u
-BASE=/p/scratch/training2666/huang25/Epi84/unlearning
+BASE=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $BASE/v5 || exit 1
 mkdir -p subs logs
 PY=$BASE/.venv/bin/python

@@ -6,7 +6,7 @@ de chaque classe, et on classe les autres images par centre le plus proche. Une 
 gold a de bonnes chances de rater. Sortie : taux d'erreur et marge moyenne par image -> v45/peu_exemples.pt"""
 import sys, torch
 torch.set_num_threads(8); torch.manual_seed(0)
-V = "/p/scratch/training2666/huang25/Epi84/unlearning/v45/"; y = torch.load(V + "cache.pt")["y"]; n = len(y); f = torch.load(V + "cache_feats.pt")
+V = "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v45/"; y = torch.load(V + "cache.pt")["y"]; n = len(y); f = torch.load(V + "cache_feats.pt")
 cnt = torch.bincount(y, minlength=100); classes = [c for c in range(100) if cnt[c] > 0]; heavy_c = [c for c in classes if cnt[c] >= 125]; heavy = torch.isin(y, torch.tensor(heavy_c))
 idx = {c: (y == c).nonzero().flatten() for c in classes}; cl_t = torch.tensor(classes); pos = {c: i for i, c in enumerate(classes)}; ypos = torch.tensor([pos[int(c)] for c in y])
 out = {}

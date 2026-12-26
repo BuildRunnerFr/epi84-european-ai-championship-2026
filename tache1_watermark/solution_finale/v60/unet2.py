@@ -22,8 +22,8 @@ import torch.nn.functional as F
 from PIL import Image
 
 sys.dont_write_bytecode = True
-T = Path("/p/scratch/training2666/huang25/Epi84/Hackathon_Watermark_Localisation_Task")
-W = Path("/p/scratch/training2666/huang25/Epi84/depot-coequipier")
+T = Path("/p/scratch/PROJET/TITULAIRE/Epi84/Hackathon_Watermark_Localisation_Task")
+W = Path("/p/scratch/PROJET/TITULAIRE/Epi84/depot-coequipier")
 V = Path(__file__).resolve().parent
 METHODES = ["pixelseal", "trustmark", "stegastamp"]
 

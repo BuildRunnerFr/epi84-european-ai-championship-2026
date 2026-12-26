@@ -2,7 +2,7 @@
 # v33 : se tromper franchement sur les ~20 % d'images les plus DIFFICILES (au lieu de classes entieres), sans extinction
 # globale. 3 entrainements (~6 min chacun, 8 epoques). N'ecrit que dans v33/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v33 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

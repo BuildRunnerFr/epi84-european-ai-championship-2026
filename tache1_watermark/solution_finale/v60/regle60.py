@@ -20,8 +20,8 @@ import numpy as np
 from scipy import ndimage
 
 sys.dont_write_bytecode = True
-T = Path("/p/scratch/training2666/huang25/Epi84/Hackathon_Watermark_Localisation_Task")
-W = Path("/p/scratch/training2666/huang25/Epi84/depot-coequipier")
+T = Path("/p/scratch/PROJET/TITULAIRE/Epi84/Hackathon_Watermark_Localisation_Task")
+W = Path("/p/scratch/PROJET/TITULAIRE/Epi84/depot-coequipier")
 V = Path(__file__).resolve().parent
 METHODES = ["pixelseal", "trustmark", "stegastamp"]; K = 5
 T_FULL = [0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 1.01]

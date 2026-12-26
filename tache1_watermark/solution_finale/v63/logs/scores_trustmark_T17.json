@@ -27,7 +27,7 @@
   "bs": 12,
   "eval_every": 600.0,
   "seed": 17,
-  "init": "/p/scratch/training2666/huang25/Epi84/unlearning/v63/poids_trustmark_L11.pt",
+  "init": "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v63/poids_trustmark_L11.pt",
   "no_dry": true
  }
 }

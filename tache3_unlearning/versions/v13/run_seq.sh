@@ -2,7 +2,7 @@
 # v13 : idees jamais testees sur la bonne base, UNE a la fois, a partir de la recette du record (f20_p10 + beta 7).
 # 3 entrainements (~2-3 min chacun). N'ecrit que dans v13/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v13 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

@@ -2,6 +2,8 @@
 
 Les GPU sont au centre de calcul de Jülich (JSC). On y accède par JuDoor. Les noms exacts (machine, projet, partition, réservation) sont donnés par les organisateurs : ils remplacent les valeurs entre chevrons.
 
+Dans les scripts, `PROJET`, `TITULAIRE`, `RESERVATION` et `LOGIN` tiennent la place des vraies valeurs : il faut les rétablir avant de lancer une commande.
+
 ## Les trois machines
 
 | Machine | Internet | GPU | Rôle |
@@ -36,7 +38,7 @@ $DIR/scores.csv  journal des scores de toute l'équipe
 
 ## L'installation (faite le 21/11)
 
-- Setup officiel : `source ~/hackathon_setup.sh` (titulaire), `source teammate.sh` (chaque membre), avec `TEAM_LEAD="huang25"`, `TEAM_FOLDER="Epi84"`. Données et venvs dans `$OFFICIEL`.
+- Setup officiel : `source ~/hackathon_setup.sh` (titulaire), `source teammate.sh` (chaque membre), avec `TEAM_LEAD="TITULAIRE"`, `TEAM_FOLDER="Epi84"`. Données et venvs dans `$OFFICIEL`.
 - Tâche 1 : starter kit et venv construits à la main (voir `docs/TACHE_1_watermark.md`).
 - Dossier d'équipe `$DIR` et files : `setup/partage.sh`, puis `sbatch slurm/noeud.sh` et `bash slurm/relancer.sh` (titulaire).
 
@@ -78,7 +80,7 @@ Les files ont été testées sans GPU : dépôt, ordre, annulation, arrêt, repr
 
 - `slurm/shell.sh`, pour le titulaire seulement, ouvre un terminal dans son propre job.
 
-La machine est JURECA-DC : compte `training2666`, partition `dc-gpu`, réservation `cispahack` (jusqu'au 22/11 14h). Ces valeurs sont déjà dans les lignes `#SBATCH`.
+La machine est JURECA-DC : compte `PROJET`, partition `dc-gpu`, réservation `RESERVATION` (jusqu'au 22/11 14h). Ces valeurs sont déjà dans les lignes `#SBATCH`.
 
 ## Les règles du GPU partagé
 

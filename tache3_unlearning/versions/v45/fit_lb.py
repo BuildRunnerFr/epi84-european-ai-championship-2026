@@ -6,7 +6,7 @@ Hypothese : note = c x mean_std(config) x retain(config), avec
 Les losses de NOTRE modele (m, s) sont calculees exactement pour chaque reglage d'extinction a partir des sorties en cache."""
 import sys, itertools, math, torch, torch.nn.functional as F
 torch.set_num_threads(4)
-V = "/p/scratch/training2666/huang25/Epi84/unlearning/v45/"
+V = "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v45/"
 c = torch.load(V + "cache.pt"); r = torch.load(V + "cache_record.pt"); y = c["y"]; n = len(y)
 Ze = r["record ext_wr1"].float(); Za = r["record ext_wr1 | copies"].float(); Zo = r["original | copies"].float()
 A, Bq, C = [0, 38], [6, 7, 8], [29, 30, 31, 33]

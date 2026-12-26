@@ -4,7 +4,7 @@
 # faite par ce script. Chaque appel est journalise dans lb_journal.txt.
 # Usage : bash soumettre_lb.sh v15/subs/f20_k16_d6_b7.pt
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B || exit 1
 # Interrupteur general : si le fichier lb_STOP existe, plus AUCUN envoi automatique (code 2 = les boucles s'arretent).
 [ -f $B/lb_STOP ] && { echo "arrete : lb_STOP present, aucun envoi"; exit 2; }

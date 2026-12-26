@@ -4,7 +4,7 @@ selon le modele du leaderboard (gold : MU ~ 1.4, SIGMA ~ 4.25 ; ajustements de f
 Usage : python choix_beta.py tag1 tag2 ..."""
 import sys, json, itertools, numpy as np, torch, torch.nn.functional as F
 torch.set_num_threads(4)
-V = "/p/scratch/training2666/huang25/Epi84/unlearning/v45/"
+V = "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v45/"
 y = torch.load(V + "cache.pt")["y"]; FITS = np.array(json.load(open(V + "fits2.json"))["fits"])[:14]      # MU SIGMA dM dS c err
 import os
 TAU = float(os.environ.get("TAU", "1"))

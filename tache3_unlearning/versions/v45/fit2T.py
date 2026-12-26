@@ -5,7 +5,7 @@ Usage : python fit2.py [nom:spec_python:note ...]   (points supplementaires)"""
 import sys, os, itertools, json, ast, numpy as np, torch, torch.nn.functional as F
 TL = float(os.environ.get("TL", "1"))
 torch.set_num_threads(4)
-V = "/p/scratch/training2666/huang25/Epi84/unlearning/v45/"
+V = "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v45/"
 c = torch.load(V + "cache.pt"); r = torch.load(V + "cache_record.pt"); y = c["y"]
 Ze = r["record ext_wr1"].float(); Za = r["record ext_wr1 | copies"].float()
 A, Bq, C = [0, 38], [6, 7, 8], [29, 30, 31, 33]

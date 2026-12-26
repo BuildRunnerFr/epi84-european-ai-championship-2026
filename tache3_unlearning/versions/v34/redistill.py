@@ -11,7 +11,7 @@ L'extinction des classes retirees est appliquee apres coup (head_shift.py), comm
 import sys, json, time, copy, argparse
 from pathlib import Path
 import numpy as np, torch, torch.nn.functional as F
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); sys.path.insert(0, str(B / "v30"))
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); sys.path.insert(0, str(B / "v30"))
 import unlearn as U  # noqa: E402
 from task_template import load_model, load_forget_images, build_model  # noqa: E402
 ap = argparse.ArgumentParser()

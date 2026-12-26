@@ -8,7 +8,7 @@ Usage : python gen_txt.py <vocab.txt> <debut> <fin> <n_par_objet> <graine> <pref
 import sys, os, time
 os.environ["HF_HUB_OFFLINE"] = "1"; os.environ["TRANSFORMERS_OFFLINE"] = "1"
 from pathlib import Path
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); sys.path.insert(0, str(B / "v30")); sys.path.insert(0, str(B)); sys.path.append(str(B / "pylib_gen"))
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); sys.path.insert(0, str(B / "v30")); sys.path.insert(0, str(B)); sys.path.append(str(B / "pylib_gen"))
 import numpy as np, torch, torch.nn.functional as F
 vocab = [l.strip() for l in open(sys.argv[1]) if l.strip()]; a, b, n, seed, pref = int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4]), int(sys.argv[5]), sys.argv[6]
 thr = float(sys.argv[7]) if len(sys.argv) > 7 else 0.5; b = min(b, len(vocab))

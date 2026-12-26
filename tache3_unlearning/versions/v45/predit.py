@@ -2,7 +2,7 @@
 """v45 - Prediction du modele du leaderboard pour des reglages (A, B, C) donnes. Usage : python predit.py "13,13,0" "16,4,0" ..."""
 import sys, torch, torch.nn.functional as F
 torch.set_num_threads(4)
-V = "/p/scratch/training2666/huang25/Epi84/unlearning/v45/"
+V = "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v45/"
 c = torch.load(V + "cache.pt"); r = torch.load(V + "cache_record.pt"); y = c["y"]
 Ze = r["record ext_wr1"].float(); Za = r["record ext_wr1 | copies"].float()
 A, Bq, C = [0, 38], [6, 7, 8], [29, 30, 31, 33]

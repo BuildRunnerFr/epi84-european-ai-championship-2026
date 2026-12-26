@@ -3,7 +3,7 @@
 # Un element change a la fois autour du record (k_aug 8, aug 1.0, delta_part 6). 3 entrainements (~3 min chacun).
 # N'ecrit que dans v15/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v15 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

@@ -3,7 +3,7 @@ AUC par image (cases 128x128), moyenne sur les images full d'une methode. Idem i
 import json, sys
 from pathlib import Path
 import numpy as np
-T = Path("/p/scratch/training2666/huang25/Epi84/Hackathon_Watermark_Localisation_Task")
+T = Path("/p/scratch/PROJET/TITULAIRE/Epi84/Hackathon_Watermark_Localisation_Task")
 meta = {m["image_name"]: m for m in json.loads((T / "release/train/metadata.json").read_text())}
 z = np.load(T / "release/train/masks_128.npz"); G = dict(zip(z["names"].tolist(), z["masks"].astype(bool)))
 
