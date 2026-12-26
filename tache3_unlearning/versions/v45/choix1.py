@@ -2,7 +2,7 @@
 """v45 - Meilleure extinction d'UNE seule classe (ou d'une liste) pour un modele en cache, selon le modele du leaderboard. Usage : python choix1.py tag classe"""
 import sys, json, numpy as np, torch, torch.nn.functional as F
 torch.set_num_threads(4)
-V = "/p/scratch/training2666/huang25/Epi84/unlearning/v45/"
+V = "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v45/"
 y = torch.load(V + "cache.pt")["y"]; FITS = np.array(json.load(open(V + "fits2.json"))["fits"])[:14]
 def ms_fit(st):
     mu, sg, dm, ds = FITS[:, 0], FITS[:, 1], FITS[:, 2], FITS[:, 3]

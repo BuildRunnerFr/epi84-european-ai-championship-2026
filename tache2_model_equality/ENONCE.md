@@ -29,18 +29,18 @@ Dossier officiel : `$OFFICIEL/model_equality/` (venv : `--venv met`). Fichiers f
 1. **Mettre au point sur les références, gratuitement.** Écrivez des prompts dans `reference_prompts.txt`, lancez `python query_reference.py`, puis :
    ```bash
    cd $OFFICIEL/model_equality && source .venv/bin/activate
-   python <votre clone>/met/analyse.py --answers reference_answers.jsonl \
+   python <votre clone>/tache2_model_equality/analyse/analyse.py --answers reference_answers.jsonl \
        --prefix ref- --key practice_answers.csv --show
    ```
    `analyse.py` (baseline : similarité TF-IDF de caractères entre réponses aux mêmes prompts, puis regroupement hiérarchique à deux seuils) cherche les meilleurs seuils sur les 9 références. Le score de `score_practice.py` porte sur le modèle seul.
 2. **Choisir le plan de requêtes avant de dépenser le budget** : combien de prompts, combien de répétitions (ex. 40 prompts × 2, en gardant 20 réponses de réserve par endpoint). Décision d'équipe.
 3. **Interroger les vrais endpoints** avec `task_template.py` (`QUERY = True`, vos prompts dans `prompts.txt`) : un seul membre lance, pour ne pas dépasser le budget.
-4. **Produire la soumission** : `python met/analyse.py --answers answers.jsonl --prefix ep- --family_thr X --model_thr Y --out submission.csv`, puis `python submission.py` (30 min entre deux).
+4. **Produire la soumission** : `python <votre clone>/tache2_model_equality/analyse/analyse.py --answers answers.jsonl --prefix ep- --family_thr X --model_thr Y --out submission.csv`, puis `python submission.py` (30 min entre deux).
 
 ## Pistes pour battre la baseline
 - **Prompts discriminants** : réponses longues et factuelles (connaissances, code, raisonnement), consignes de format précises. Le style change avec le prompt système et la persona, pas les connaissances ni les tics du modèle.
 - **Les pièges « même modèle »** (persona, prompt système, tatouage, température) changent beaucoup le texte : une similarité de surface les sépare à tort. Testez des caractéristiques robustes au style : contenu factuel, nombres, structure, longueur relative.
 - **Les pièges « modèle différent »** (fp8, LoRA 0,3) changent peu le texte : il faut des prompts où de petites différences de poids changent la réponse (questions difficiles, longues générations).
-- Le test MMD du papier (`met/mmd_test.py`, fiche 2) s'applique si vous avez plusieurs réponses par prompt (répétitions).
+- Le test MMD du papier (`analyse/mmd_test.py`) s'applique si vous avez plusieurs réponses par prompt (répétitions).
 - **Ne pas régler sur le score public** : il ne couvre qu'une partie des paires, et les organisateurs préviennent qu'un réglage sur ce score peut s'effondrer au classement final. Jugez la méthode sur les endpoints `ref-`.
 - Références citées par les organisateurs : MET (arXiv 2410.20247), RUT, un test d'uniformité par rangs pour auditer une API (2506.06975), AgentProv (2609.00052).

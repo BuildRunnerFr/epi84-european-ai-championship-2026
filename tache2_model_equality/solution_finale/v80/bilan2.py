@@ -1,6 +1,6 @@
 """v80 : bilan par endpoint : z poole (nouvelles reponses), z phase A (CSV de l'equipe, hors identite), z combine, T_hat."""
 import csv, math, sys, collections
-O = "/p/scratch/training2666/huang25/Epi84/model_equality/output/"
+O = "/p/scratch/PROJET/TITULAIRE/Epi84/model_equality/output/"
 old = collections.defaultdict(lambda: [0.0, 0.0, 0])
 for f in ["temp_ep_A.csv", "temp_ep_B.csv", "temp_ep_C.csv"]:
     for r in csv.DictReader(open(O + f)):

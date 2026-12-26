@@ -14,7 +14,7 @@ La clé est lue dans TEAM_API_KEY (jamais affichée).
 
 Répétition générale (références, gratuites) :
   python met/collecte.py --prompts met/prompts_phaseA.csv --endpoints ref --tirages 3 --plafond 30 \\
-      --sortie $OFFICIEL/model_equality/output/huang25/repetition_ref.jsonl
+      --sortie $OFFICIEL/model_equality/output/TITULAIRE/repetition_ref.jsonl
 Vrais endpoints (décision d'équipe) : d'abord à blanc, puis avec --confirmer :
   python met/collecte.py --prompts met/prompts_phaseA.csv --endpoints ep --tirages 3 --plafond 30 \\
       --sortie $OFFICIEL/model_equality/output/collecte_ep.jsonl [--confirmer]

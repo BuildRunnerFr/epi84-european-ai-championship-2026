@@ -6,7 +6,7 @@ Usage : python gen.py <classe_debut> <classe_fin_exclue> <nb_par_classe> <sortie
 import sys, time
 from pathlib import Path
 import torch, torch.nn.functional as F
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); sys.path.insert(0, str(B))
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); sys.path.insert(0, str(B))
 import os; os.chdir(B)
 from task_template import load_model
 c0, c1, per, out = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]

@@ -2,7 +2,7 @@ import torch, json, math, itertools, torch.nn.functional as F
 from pathlib import Path
 torch.set_num_threads(4); torch.manual_seed(0)
 # v9 : simulateur (voir v8/NOTES.md). Lit les reponses enregistrees en v8/cache ET v9/cache, et les notes de v9/lb.json.
-B = Path('/p/scratch/training2666/huang25/Epi84/unlearning')
+B = Path('/p/scratch/PROJET/TITULAIRE/Epi84/unlearning')
 C = B/'v8'/'cache'
 meta = torch.load(C/'_meta.pt'); y, full, FULL = meta['y'], meta['full'], meta['full_cls']; N = len(y)
 files = {p.stem: p for d in (B/'v8'/'cache', B/'v9'/'cache') for p in sorted(d.glob('*.pt')) if p.stem != '_meta'}

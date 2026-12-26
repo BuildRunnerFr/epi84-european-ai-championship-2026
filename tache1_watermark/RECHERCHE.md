@@ -2,8 +2,8 @@
 
 ## Règles fixées avant les expériences (21/11, 18h15)
 
-- **Plis gelés** : `watermark/splits.json`, 5 plis stratifiés par méthode × `full_watermark`, graine 0
-  (`python watermark/protocole.py --creer`, refuse de les recréer). Toutes les mesures se font dessus.
+- **Plis gelés** : `recherche/splits.json`, 5 plis stratifiés par méthode × `full_watermark`, graine 0
+  (`python recherche/protocole.py --creer`, refuse de les recréer). Toutes les mesures se font dessus.
 - **Score rapporté** : mIoU officiel sur le pli tenu à l'écart, moyenné sur les 5 plis, ± écart-type entre plis,
   avec le détail par méthode. Tout réglage (seuil, paramètre de post-traitement) se fait sur les 4 autres plis.
 - **Gain retenu** seulement s'il est > 0,02, > écart-type du gain entre plis, et positif sur ≥ 4 plis sur 5
@@ -15,7 +15,7 @@
   calée sur les statistiques du train (surfaces, rapports, types), pas sur le score ; validation sur les vraies images.
 - **Test** : prédiction finale seulement. **Score public** : un seul regard, à la fin, comme contrôle indépendant.
 - Pas d'augmentation miroir / rotation tant qu'elle n'est pas validée (H4).
-- **Ressources** : GPU 2 (watermark) et GPU 3, attribué à la tâche 1 par huang25 à 18h15. Supports du synthétique : train seulement (pas de téléchargement).
+- **Ressources** : GPU 2 (watermark) et GPU 3, attribué à la tâche 1 par le titulaire à 18h15. Supports du synthétique : train seulement (pas de téléchargement).
 
 ## Références (protocole)
 
@@ -26,7 +26,7 @@
 | Classe majoritaire devinée (moyenne de la carte) | 0,4040 ± 0,0175 | 0,4300 | 0,4488 | 0,3332 |
 | *Oracle classe majoritaire (borne, connaît le masque)* | *0,4547 ± 0,0048* | *0,4516* | *0,4523* | *0,4601* |
 
-## Analyse des données (`watermark/analyse_donnees.py`, PNG dans `output/recherche/`)
+## Analyse des données (`recherche/analyse_donnees.py`, PNG dans `output/recherche/`)
 
 - `full_watermark` sépare deux régimes. **Partiel** : zone tatouée petite (part q10/50/90 = 0,01/0,04/0,23),
   une composante en général, souvent un rectangle plein (rectangularité médiane 0,97 ; q10 0,4 : objets transplantés).
@@ -48,7 +48,7 @@
 | H6a | Trous des images full par occlusion : flouter une boîte et mesurer la variation de la marge de décodage de l'image entière | 1 (test, 15 images / méthode, CPU) | — | AUC 0,67 | AUC 0,80 | AUC 0,72 | **Rejetée** : effet minuscule (médiane −0,1 % à −3 %) devant la dispersion ; une recherche parmi des centaines de boîtes ne trouverait pas le trou. |
 | H1 | Cartes par position (corrélation au message connu) : une carte seule + un seuil par méthode | 13 cartes évaluées | meilleures : PS `ps_512` 0,4715 ± 0,008 ; TM `tm_245` 0,4649 ± 0,007 ; SS `ss_16` 0,3634 ± 0,024 | AUC 0,89 (0,94 à 256 px) | AUC 0,91 | AUC 0,66 | Gardée (PS/TM). Fenêtres : PS 0,453, TM 0,281, SS 0,255. AUC élevée mais portée par les grandes zones. |
 
-## Analyse d'erreurs de H3b (`watermark/analyse_erreurs.py`, repli U-Net, 510 images)
+## Analyse d'erreurs de H3b (`recherche/analyse_erreurs.py`, repli U-Net, 510 images)
 
 - **Régime** (full / partiel) : presque parfait ; oracle régime parfait −0,003 → pas un levier.
 - **Boîtes** (images partielles) : IoU médiane de la boîte choisie PS 0,015, TM 0,29, SS 0,000. Oracle « meilleure des 20

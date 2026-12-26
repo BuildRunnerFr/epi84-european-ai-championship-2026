@@ -1,7 +1,7 @@
 #!/bin/bash
 # Sweep v2 sequentiel sur 1 GPU (~2 min par run). A deposer dans la file du GPU 1.
 set -u
-cd /p/scratch/training2666/huang25/Epi84/unlearning/v2 || exit 1
+cd /p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v2 || exit 1
 mkdir -p subs logs
 PY=../.venv/bin/python
 run () {  # nom, puis arguments

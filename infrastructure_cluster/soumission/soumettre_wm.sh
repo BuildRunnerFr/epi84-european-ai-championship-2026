@@ -1,12 +1,12 @@
 #!/bin/bash
 # Soumet UN fichier de masques au leaderboard WATERMARK avec la fonction submit() de submission_template.py (inchange),
-# cle lue dans ~/.hack_api_key (jamais affichee). Autorise par E. le 22/11 a ~9h06 (voir CONSIGNES_AGENT.md).
+# cle lue dans ~/.hack_api_key (jamais affichee). Autorise par E. le 22/11 a ~9h06.
 # Garde-fous : fichier sous unlearning/v6N/subs/*.pt, verification du format (1020 masques 128x128 en 0/1, noms du test
 # complets et uniques, < 20 Mo), 10 min au moins depuis la soumission watermark precedente faite par ce script,
 # jamais deux fois le meme fichier. Journal : wm_journal.txt.
 # Usage : bash soumettre_wm.sh v60/subs/xxx.pt
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning; W=/p/scratch/training2666/huang25/Epi84/Hackathon_Watermark_Localisation_Task
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning; W=/p/scratch/PROJET/TITULAIRE/Epi84/Hackathon_Watermark_Localisation_Task
 cd $B || exit 1
 [ -f $B/wm_STOP ] && { echo "arrete : wm_STOP present, aucun envoi"; exit 2; }
 F="${1:?usage : bash soumettre_wm.sh v6N/subs/fichier.pt}"

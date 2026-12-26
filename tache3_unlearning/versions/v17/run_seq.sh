@@ -3,7 +3,7 @@
 # plus legeres (copies plus fortes = 0.1307 < 0.1412). Recette du record sinon. Puis extinction beta=7.
 # ~5 + 4 + 9 min. N'ecrit que dans v17/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v17 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

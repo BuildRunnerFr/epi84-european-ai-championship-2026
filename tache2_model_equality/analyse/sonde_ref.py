@@ -5,7 +5,7 @@ La clé d'API est lue dans TEAM_API_KEY (jamais affichée ni écrite). Au plus -
 (la limite de l'équipe est 4 : on en laisse aux autres membres). Reprise : les (endpoint, id, tirage) déjà
 présents dans --sortie ne sont pas redemandés.
 
-  python met/sonde_ref.py --prompts met/batterie.csv --tirages 4 --sortie $OFFICIEL/model_equality/output/huang25/sonde_ref.jsonl
+  python met/sonde_ref.py --prompts met/batterie.csv --tirages 4 --sortie $OFFICIEL/model_equality/output/TITULAIRE/sonde_ref.jsonl
   python met/sonde_ref.py --prompts met/batterie.csv --fake
 """
 import argparse

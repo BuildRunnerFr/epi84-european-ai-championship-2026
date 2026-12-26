@@ -3,7 +3,7 @@
 # 4 entrainements (~4 min chacun). Chaque modele est garde SANS extinction globale (.pt) et AVEC beta=7 (_b7.pt).
 # N'ecrit que dans v19/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v19 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

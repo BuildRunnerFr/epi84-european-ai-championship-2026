@@ -15,8 +15,8 @@ from pathlib import Path
 
 import numpy as np
 
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning")
-TASK = Path("/p/scratch/training2666/huang25/Epi84/Hackathon_Watermark_Localisation_Task")
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning")
+TASK = Path("/p/scratch/PROJET/TITULAIRE/Epi84/Hackathon_Watermark_Localisation_Task")
 METHODS = ["pixelseal", "trustmark", "stegastamp"]
 TS = [0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7]
 A_ = [0.5, 0.7, 1.0, 1.4, 2.0]

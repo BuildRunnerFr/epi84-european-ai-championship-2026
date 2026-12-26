@@ -5,7 +5,7 @@ import csv, json, os, sys, time
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 torch.set_num_threads(8)
-V = "/p/scratch/training2666/huang25/Epi84/unlearning/v80/"
+V = "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v80/"
 d, eps, out = sys.argv[1], set(sys.argv[2].split(",")), sys.argv[3]
 TEMPS = [0.6, 0.65, 0.7, 0.75, 0.8]
 done = set()

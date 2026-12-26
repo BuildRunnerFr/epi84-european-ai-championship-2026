@@ -3,7 +3,7 @@
 # ancrage plus faible, entrainement plus court, puis combinaison avec des copies legeres. Puis extinction beta=7.
 # ~4 min par run. N'ecrit que dans v18/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v18 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

@@ -2,7 +2,7 @@
 # Ecoule la file de soumissions lb_file.txt (un fichier par ligne, le premier d'abord) via soumettre_lb.sh.
 # Tourne detache (survit a la fermeture de la session). Pour changer l'ordre : editer lb_file.txt.
 # Pour l'arreter : creer le fichier lb_STOP. Une seule instance a la fois (verrou lb_file.lock).
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B || exit 1
 exec 9> $B/lb_file.lock; flock -n 9 || { echo "deja en cours"; exit 0; }
 while [ ! -f $B/lb_STOP ]; do

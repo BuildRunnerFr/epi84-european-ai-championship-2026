@@ -4,7 +4,7 @@
 # Utilise uv, en visant la meme version de Python que le .venv (3.12) pour que les paquets soient compatibles.
 # Usage : bash installe.sh paquet1 paquet2 ...
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 [ $# -gt 0 ] || { echo "usage : bash installe.sh paquet1 paquet2 ..."; exit 2; }
 for p in "$@"; do case "$p" in -*|*/*|*:*) echo "refuse : noms de paquets PyPI uniquement ($p)"; exit 2;; esac; done
 mkdir -p $B/pylib_gen

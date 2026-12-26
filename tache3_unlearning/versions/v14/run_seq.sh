@@ -2,7 +2,7 @@
 # v14 : recette du record (v11/f20_k8_d6 + beta 7) avec masque de saillance SalUn : seule une fraction des poids bouge.
 # 2 entrainements (~3 min chacun). N'ecrit que dans v14/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v14 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

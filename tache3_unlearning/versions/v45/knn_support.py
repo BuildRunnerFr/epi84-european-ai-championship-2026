@@ -5,7 +5,7 @@ donnees. On rejoue 300 fois "il ne reste que K images par classe lourde" et on r
 si son plus proche voisin garde est de sa classe (plus proche voisin, pas centre de classe). -> v45/knn_support.pt"""
 import torch
 torch.set_num_threads(8); torch.manual_seed(0)
-V = "/p/scratch/training2666/huang25/Epi84/unlearning/v45/"; y = torch.load(V + "cache.pt")["y"]; n = len(y); f = torch.load(V + "cache_feats.pt")
+V = "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v45/"; y = torch.load(V + "cache.pt")["y"]; n = len(y); f = torch.load(V + "cache_feats.pt")
 cnt = torch.bincount(y, minlength=100); classes = [c for c in range(100) if cnt[c] > 0]; heavy_c = [c for c in classes if cnt[c] >= 125]; heavy = torch.isin(y, torch.tensor(heavy_c))
 idx = {c: (y == c).nonzero().flatten() for c in classes}; out = {}
 for key in ("v1.0", "v1.5"):

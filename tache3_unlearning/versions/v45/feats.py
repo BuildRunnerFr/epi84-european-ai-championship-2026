@@ -4,7 +4,7 @@ image exacte + moyenne sur 16 vues modifiees (force 1.0) + moyenne sur 16 vues (
 import sys
 from pathlib import Path
 import torch
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); V = B / "v45"; sys.path.insert(0, str(B / "v30"))
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); V = B / "v45"; sys.path.insert(0, str(B / "v30"))
 import unlearn as U
 from task_template import load_model, load_forget_images
 m = load_model().eval(); forget = load_forget_images(); n = len(forget)

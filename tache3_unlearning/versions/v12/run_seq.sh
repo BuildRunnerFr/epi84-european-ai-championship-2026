@@ -2,7 +2,7 @@
 # v12 : recette du record (code v5 inchange) avec plus d'oubli sur les classes partielles (delta_part 12 et 14),
 # puis extinction beta=7. ~2 min par run. N'ecrit que dans v12/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v12 || exit 1
 mkdir -p subs logs
 PY=$B/.venv/bin/python

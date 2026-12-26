@@ -4,7 +4,7 @@ les images. On l'imite en baissant le biais de chaque classe de kappa x log(N / 
 loss moyenne/ecart-type et le mean_std predit, pour choisir (modele, kappa, N). Usage : python prior.py tag[:N] ..."""
 import sys, json, math, numpy as np, torch, torch.nn.functional as F
 torch.set_num_threads(4)
-V = "/p/scratch/training2666/huang25/Epi84/unlearning/v45/"; y = torch.load(V + "cache.pt")["y"]; n = len(y); FITS = np.array(json.load(open(V + "fits2.json"))["fits"])[:14]
+V = "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v45/"; y = torch.load(V + "cache.pt")["y"]; n = len(y); FITS = np.array(json.load(open(V + "fits2.json"))["fits"])[:14]
 cnt = torch.bincount(y, minlength=100).float(); heavy = torch.isin(y, (cnt >= 125).nonzero().flatten())
 def ms_fit(st):
     mu, sg, dm, ds = FITS[:, 0], FITS[:, 1], FITS[:, 2], FITS[:, 3]

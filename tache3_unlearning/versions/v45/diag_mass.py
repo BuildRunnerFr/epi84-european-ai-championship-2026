@@ -4,7 +4,7 @@ reponses, et les 6 classes qui recoivent le plus de probabilite a T=2 (ce que co
 import sys
 from pathlib import Path
 import torch, torch.nn.functional as F
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); V = B / "v45"; sys.path.insert(0, str(B / "v30"))
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); V = B / "v45"; sys.path.insert(0, str(B / "v30"))
 import unlearn as U
 from task_template import load_model, load_forget_images
 dev = "cuda"; forget = load_forget_images(); c = torch.load(V / "cache.pt"); y = c["y"].to(dev); K = 100

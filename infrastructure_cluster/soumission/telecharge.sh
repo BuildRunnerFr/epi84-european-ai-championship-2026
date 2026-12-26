@@ -4,7 +4,7 @@
 # rien n'est envoye (simple telechargement), journal dans ext/telechargements.txt.
 # Usage : bash telecharge.sh <url> <nom_de_fichier>
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 URL="${1:?usage : bash telecharge.sh <url> <nom_de_fichier>}"; NOM="${2:?nom de fichier manquant}"
 case "$URL" in http://*|https://*) ;; *) echo "refuse : URL http(s) uniquement"; exit 2;; esac
 case "$NOM" in */*|.*) echo "refuse : nom de fichier simple uniquement"; exit 2;; esac

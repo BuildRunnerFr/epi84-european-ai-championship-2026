@@ -6,7 +6,7 @@ copies, on perd cette moitie de la note. Aucun entrainement, ~2 min."""
 import sys, math
 from pathlib import Path
 import torch, torch.nn.functional as F
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); sys.path.insert(0, str(B / "v30"))
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); sys.path.insert(0, str(B / "v30"))
 import unlearn as U
 from task_template import load_model, load_forget_images
 forget = load_forget_images(); orig = load_model(); y = U.logits_u8(orig, forget).argmax(1); N = len(y)

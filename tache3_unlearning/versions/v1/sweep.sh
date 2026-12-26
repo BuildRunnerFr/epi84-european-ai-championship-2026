@@ -1,9 +1,9 @@
 #!/bin/bash
-#SBATCH --account=training2666
+#SBATCH --account=PROJET
 #SBATCH --nodes=1
 #SBATCH --ntasks-per-node=1
 #SBATCH --gres=gpu:4
-#SBATCH --reservation=cispahack
+#SBATCH --reservation=RESERVATION
 #SBATCH --cpus-per-task=32
 #SBATCH --partition=dc-gpu
 #SBATCH --time=01:00:00

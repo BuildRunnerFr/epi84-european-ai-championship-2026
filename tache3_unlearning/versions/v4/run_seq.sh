@@ -2,7 +2,7 @@
 # Sweep v4 sequentiel sur 1 GPU (~1 min de diag + ~2-3 min par run). A deposer dans la file du GPU 1.
 # Cible delta : logits de l'original, logit de la classe memorisee baisse de delta.
 set -u
-BASE=/p/scratch/training2666/huang25/Epi84/unlearning
+BASE=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $BASE/v4 || exit 1
 mkdir -p subs logs
 PY=$BASE/.venv/bin/python

@@ -10,7 +10,7 @@ Le modele repond ensuite aux images a oublier "par generalisation", comme a des 
 import sys, os, json, time, copy, math, argparse, glob
 from pathlib import Path
 import torch, torch.nn.functional as F
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); sys.path.insert(0, str(B / "v30")); 
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); sys.path.insert(0, str(B / "v30")); 
 import unlearn as U  # noqa: E402 (chdir vers unlearning/, augment, mosaic, logits_u8, stats)
 from task_template import load_model, load_forget_images, build_model  # noqa: E402
 ap = argparse.ArgumentParser()

@@ -15,7 +15,7 @@
   "bs": 48,
   "lr": 5e-05,
   "seed": 0,
-  "out": "/p/scratch/training2666/huang25/Epi84/unlearning/v3/subs/k2_a10.pt"
+  "out": "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v3/subs/k2_a10.pt"
  },
  "history": [
   {

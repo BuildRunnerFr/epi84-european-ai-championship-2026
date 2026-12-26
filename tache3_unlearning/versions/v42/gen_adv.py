@@ -6,7 +6,7 @@ Usage : python gen_adv.py <debut> <fin> <sortie.pt>"""
 import sys, time
 from pathlib import Path
 import torch, torch.nn.functional as F
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); sys.path.insert(0, str(B / "v30"))
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); sys.path.insert(0, str(B / "v30"))
 import unlearn as U
 from task_template import load_model, load_forget_images
 a, b, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]

@@ -2,7 +2,7 @@
 # Prépare le dossier de l'équipe. À lancer UNE fois, par le titulaire du nœud, sur le
 # nœud de login, avec les identifiants JuDoor de TOUS les membres de l'équipe :
 #   bash setup/partage.sh <dossier_projet> <identifiant1> <identifiant2> ...
-# Le groupe Unix du projet (ex. training2666) est commun à TOUTES les équipes : on ne
+# Le groupe Unix du projet (PROJET) est commun à TOUTES les équipes : on ne
 # s'en sert pas. Le dossier est fermé au groupe et ouvert aux seuls membres listés,
 # par ACL (setfacl), y compris pour les fichiers créés plus tard (ACL par défaut).
 # Membre ajouté plus tard : setup/ajouter_membre.sh (chaque membre, pour ses fichiers).

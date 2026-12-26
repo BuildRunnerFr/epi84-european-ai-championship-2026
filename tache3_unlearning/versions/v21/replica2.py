@@ -12,7 +12,7 @@ import sys, json, time, copy, math
 from pathlib import Path
 import numpy as np, torch, torch.nn as nn, torch.nn.functional as F
 
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); V = B / "v21"
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); V = B / "v21"
 sys.path.insert(0, str(B / "v19")); sys.path.insert(0, str(B))
 import unlearn as U  # noqa: E402  (augment ; fait chdir vers unlearning/)
 from task_template import build_model, load_model  # noqa: E402

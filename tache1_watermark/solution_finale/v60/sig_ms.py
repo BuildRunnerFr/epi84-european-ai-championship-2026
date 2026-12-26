@@ -19,7 +19,7 @@ import torch.nn.functional as F
 from PIL import Image
 
 sys.dont_write_bytecode = True
-T = Path("/p/scratch/training2666/huang25/Epi84/Hackathon_Watermark_Localisation_Task")
+T = Path("/p/scratch/PROJET/TITULAIRE/Epi84/Hackathon_Watermark_Localisation_Task")
 V = Path(__file__).resolve().parent
 sys.path.insert(0, str(T))
 from wmloc.watermarks import load_watermark  # noqa: E402

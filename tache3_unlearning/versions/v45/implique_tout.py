@@ -3,7 +3,7 @@
 Le "reste" (= prediction x retain) dit ce que vaut vraiment chaque recette, une fois retire l'effet du reglage d'extinction. CPU."""
 import json, os, numpy as np, torch, torch.nn.functional as F
 torch.set_num_threads(4)
-V = "/p/scratch/training2666/huang25/Epi84/unlearning/v45/"
+V = "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v45/"
 y = torch.load(V + "cache.pt")["y"]; FITS = np.array(json.load(open(V + "fits2.json"))["fits"])[:14]
 GR = {"0/38": [0, 38], "lant": [6, 7, 8], "bat": [29, 30, 31, 33]}
 oth = ~torch.isin(y, torch.tensor([0, 38, 6, 7, 8, 29, 30, 31, 33]))

@@ -2,7 +2,7 @@
 # v9 "professeur coherent" : 5 entrainements (~2-3 min chacun) + enregistrement des reponses pour le simulateur (~1 min).
 # A deposer dans la file d'un GPU de l'equipe. N'ecrit que dans v9/.
 set -u
-B=/p/scratch/training2666/huang25/Epi84/unlearning
+B=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $B/v9 || exit 1
 mkdir -p subs logs cache
 PY=$B/.venv/bin/python

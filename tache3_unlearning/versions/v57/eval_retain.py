@@ -4,7 +4,7 @@ accord avec l'original (remplace le rapport d'accuracy) et KL(original || modele
 Usage : python eval_retain.py tag=chemin.pt ...   -> une ligne par modele + v57/retain.json"""
 import sys, json, numpy as np, torch, torch.nn.functional as F
 from pathlib import Path
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); sys.path.insert(0, str(B / "v30"))
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); sys.path.insert(0, str(B / "v30"))
 import unlearn as U
 from task_template import load_model, build_model
 X = torch.from_numpy(np.load(B / "v57/gen/txt_all.npy")); orig = load_model(); zo = U.logits_u8(orig, X).float(); yo = zo.argmax(1); po = F.log_softmax(zo / 2, 1)

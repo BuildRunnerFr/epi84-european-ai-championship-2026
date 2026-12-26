@@ -6,7 +6,7 @@ Usage : python gen_var.py <debut> <fin> <force 0-1> <graine> <sortie.npy> [planc
 import sys, os, time
 os.environ["HF_HUB_OFFLINE"] = "1"; os.environ["TRANSFORMERS_OFFLINE"] = "1"
 from pathlib import Path
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); sys.path.insert(0, str(B / "v30")); sys.path.insert(0, str(B)); sys.path.append(str(B / "pylib_gen"))
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); sys.path.insert(0, str(B / "v30")); sys.path.insert(0, str(B)); sys.path.append(str(B / "pylib_gen"))
 import numpy as np, torch, torch.nn.functional as F
 a, b, strength, seed, out = int(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]), int(sys.argv[4]), sys.argv[5]
 sheet = sys.argv[6] if len(sys.argv) > 6 else None

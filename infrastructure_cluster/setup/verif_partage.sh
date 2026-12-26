@@ -22,4 +22,4 @@ for c in "$DIR"/membres/*/; do
     [ -r "$c" ] && [ -x "$c" ] || { echo "ATTENTION : clone illisible : $c"; ok=0; }
 done
 ls "$DIR"/queue/.calcul_* >/dev/null 2>&1 && echo "Le nœud de calcul a déjà écrit dans le dossier : $(ls "$DIR"/queue/.calcul_* | xargs -n1 basename | tr '\n' ' ')"
-[ $ok = 1 ] && echo "PARTAGE OK" || echo "PARTAGE INCOMPLET : voir fiche 4, section 4, et prévenir le titulaire"
+[ $ok = 1 ] && echo "PARTAGE OK" || echo "PARTAGE INCOMPLET : voir CLUSTER.md, et prévenir le titulaire"

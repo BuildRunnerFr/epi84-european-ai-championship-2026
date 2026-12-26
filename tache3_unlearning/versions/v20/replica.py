@@ -19,7 +19,7 @@ import sys, json, time, copy, math
 from pathlib import Path
 import numpy as np, torch, torch.nn.functional as F, timm
 
-B = Path("/p/scratch/training2666/huang25/Epi84/unlearning"); V = B / "v20"
+B = Path("/p/scratch/PROJET/TITULAIRE/Epi84/unlearning"); V = B / "v20"
 sys.path.insert(0, str(B / "v19"))
 import unlearn as U  # noqa: E402  (augment)
 dev = "cuda"; t0 = time.time()

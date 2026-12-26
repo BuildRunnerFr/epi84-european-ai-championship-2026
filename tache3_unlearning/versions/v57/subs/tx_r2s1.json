@@ -11,8 +11,8 @@
   "lr": 0.0002,
   "bs": 96,
   "T": 2.0,
-  "data": "/p/scratch/training2666/huang25/Epi84/unlearning/v57/gen/txt_all.npy",
-  "out": "/p/scratch/training2666/huang25/Epi84/unlearning/v57/subs/tx_r2s1.pt"
+  "data": "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v57/gen/txt_all.npy",
+  "out": "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v57/subs/tx_r2s1.pt"
  },
  "history": [
   {

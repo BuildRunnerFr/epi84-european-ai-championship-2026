@@ -3,7 +3,7 @@
 # sur le forget set, et on le recolle a l'original sur des mosaiques SANS les classes entieres.
 # ~2 min par run + ~1 min d'eval. A deposer dans la file du GPU 1.
 set -u
-BASE=/p/scratch/training2666/huang25/Epi84/unlearning
+BASE=/p/scratch/PROJET/TITULAIRE/Epi84/unlearning
 cd $BASE/v7 || exit 1
 mkdir -p subs logs
 PY=$BASE/.venv/bin/python

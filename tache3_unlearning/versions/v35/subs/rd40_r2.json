@@ -7,8 +7,8 @@
   "lr": 0.0002,
   "bs": 96,
   "T": 2.0,
-  "data": "/p/scratch/training2666/huang25/Epi84/unlearning/ext/coco_unl_40k_224.npy",
-  "out": "/p/scratch/training2666/huang25/Epi84/unlearning/v35/subs/rd40_r2.pt"
+  "data": "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/ext/coco_unl_40k_224.npy",
+  "out": "/p/scratch/PROJET/TITULAIRE/Epi84/unlearning/v35/subs/rd40_r2.pt"
  },
  "history": [
   {
